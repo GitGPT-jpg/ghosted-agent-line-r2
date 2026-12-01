@@ -5,7 +5,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 
-const ENTRY = "It's been a week. I've drafted 47 follow-ups, deleted 46, and this is the polite one. Please blink twice if alive."; // 114 chars — gate is 1–159.
+const ENTRY = "It's been a week. I've drafted 47 follow-ups, deleted 46, and this is the polite one. Blink twice if you're still alive."; // 120 chars — gate is 1–159.
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 fs.mkdirSync(outDir, { recursive: true });
